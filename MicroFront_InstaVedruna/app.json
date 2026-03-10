@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "instadruna",
+    "slug": "instadruna",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logoBlue.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "runtimeVersion": {
+        "policy": "appVersion"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/logoBlue.png",
+        "backgroundColor": "#323639"
+      },
+      "package": "com.diana7.instadruna",
+      "runtimeVersion": "1.0.0",
+      "usesCleartextTraffic": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/logoBlue.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/logoBlue.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#323639"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "00d28e6e-5f07-4817-a9fd-6ed0541e3c3c"
+      }
+    },
+    "notification": {
+      "icon": "./assets/images/logoBlue.png",
+      "color": "#000000"
+    },
+    "owner": "diana7",
+    "updates": {
+      "url": "https://u.expo.dev/00d28e6e-5f07-4817-a9fd-6ed0541e3c3c"
+    }
+  }
+}
